@@ -17,7 +17,7 @@ Carte en ligne : <ADRESSE GITHUB PAGES>
 
 **Habitants (un effectif).** Un cercle par commune, de surface proportionnelle à la population municipale (INSEE) : le rayon varie comme la racine carrée de la population. Le cercle est posé sur un point situé dans la commune.
 
-**Part du territoire en cœur (un taux).** Des classes de couleur, du clair au foncé. Bornes : 10 et 30 %, choisies d'après la distribution (55 communes à zéro, 2 communes entre 0,01 et 10 %, 5 entre 10 et 30 %, 7 à 30 % et plus). Une part en cœur inférieure à 0,01 % est comptée comme nulle : les 55 communes concernées sont à 0,0000 % dans le tableau, et la plus petite part en cœur est 2,36 % (Betpouey). Les communes sans cœur forment la première classe.
+**Part du territoire en cœur (un taux).** Des classes de couleur, du clair au foncé. Bornes : 10 et 30 %, choisies d'après la distribution (55 communes à zéro, 2 communes entre 0,01 et 10 %, 5 entre 10 et 30 %, 7 à 30 % et plus). Une part en cœur inférieure à 0,01 % est comptée comme nulle : les 55 communes concernées sont à 0,0000 % dans le tableau, et la plus petite part en cœur est 2,36 %. Les communes sans cœur forment la première classe.
 
 **Lecture.** Fiche au clic ; nom et aplat plus opaque au survol ; liste pour n'afficher que les communes avec du cœur ou en aire d'adhésion seule ; fond Plan IGN ou photographies aériennes ; ombrage léger du relief, décoché à l'ouverture pour ne pas gêner la lecture des aplats. Les aplats passent sous les écritures du Plan IGN.
 
@@ -47,7 +47,7 @@ Chiffres relevés par `preparer.py` (voir `controles.txt`) :
 
 ## Sources et mentions de crédit
 
-Communes : IGN, ADMIN EXPRESS, édition 2026 ; population : INSEE, population municipale. Cœur et aire d'adhésion : DREAL Nouvelle-Aquitaine. Fond : Plan IGN © IGN ; photographies aériennes © IGN ; relief © Mapterhorn. Licence Ouverte 2.0 (Etalab).
+Communes : IGN, ADMIN EXPRESS, édition 2026 ; population : INSEE, population municipale. Cœur et aire d'adhésion : DREAL Nouvelle-Aquitaine. Fond : Plan IGN © IGN ; photographies aériennes © IGN ; relief © Mapterhorn.
 
 ## Journal de bord
 
