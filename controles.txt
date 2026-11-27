@@ -1,0 +1,131 @@
+== Systèmes de coordonnées
+communes : EPSG:2154 | communes_precis : EPSG:2154
+cœur : EPSG:4326 | aire : EPSG:4326
+
+== Données
+communes : 1014 | communes_precis : 1014
+surface du cœur (km²) : 458.1 | aire d'adhésion (km²) : 1366.8 | recouvrement cœur/aire (km²) : 0.014
+dates de la population : <ArrowStringArray>
+['2022-01-01']
+Length: 1, dtype: str
+populations manquantes : 0
+écart maximal surface_km2 / aire recalculée sur le tracé précis (%) : 1.114
+
+== Sélection des communes : part du territoire dans le Parc (cœur ou aire)
+communes qui touchent le Parc (part_parc > 0), tracé précis : 107 | tracé généralisé : 112
+
+Les 50 plus petites parts non nulles (tracé précis), pour choisir le seuil :
+                  nom  part_parc  part_coeur  part_aire
+                Asson     0.0000      0.0000     0.0000
+             Esparros     0.0000      0.0000     0.0000
+            Ayzac-Ost     0.0000      0.0000     0.0000
+  Oloron-Sainte-Marie     0.0000      0.0000     0.0000
+               Salles     0.0000      0.0000     0.0000
+                Génos     0.0000      0.0000     0.0000
+           Boô-Silhen     0.0000      0.0000     0.0000
+    Haut-de-Bosdarros     0.0000      0.0000     0.0000
+        Saint-Pastous     0.0000      0.0000     0.0000
+               Gazost     0.0000      0.0000     0.0000
+                  Ens     0.0000      0.0000     0.0000
+                 Azet     0.0000      0.0000     0.0000
+                  Gez     0.0000      0.0000     0.0000
+               Cadéac     0.0000      0.0000     0.0000
+ Beyrède-Jumet-Camous     0.0000      0.0000     0.0000
+             Grailhen     0.0000      0.0000     0.0000
+          Asasp-Arros     0.0000      0.0000     0.0000
+Bruges-Capbis-Mifaget     0.0000      0.0000     0.0000
+              Grézian     0.0001      0.0000     0.0001
+          Eaux-Bonnes     0.0001      0.0000     0.0001
+           Lées-Athas     0.0001      0.0000     0.0001
+         Osse-en-Aspe     0.0002      0.0000     0.0002
+              Sailhan     0.0002      0.0000     0.0002
+               Arreau     0.0002      0.0000     0.0002
+             Camparan     0.0003      0.0000     0.0003
+             Sarrance     0.0004      0.0000     0.0004
+              Bourisp     0.0004      0.0000     0.0004
+               Aydius     0.0004      0.0000     0.0004
+         Louvie-Juzon     0.0005      0.0000     0.0005
+          Vier-Bordes     0.0006      0.0000     0.0006
+                 Buzy     0.0007      0.0000     0.0007
+                Béost     0.0007      0.0000     0.0007
+        Gère-Bélesten     0.0010      0.0000     0.0010
+            Aste-Béon     0.0010      0.0000     0.0010
+               Soulom     0.0046      0.0000     0.0046
+        Sainte-Colome     0.0056      0.0000     0.0056
+             Rébénacq     0.0087      0.0000     0.0087
+               Sassis     0.0094      0.0000     0.0094
+               Lescun    11.8086     11.8082     0.0004
+            Aragnouet    28.9748     28.9744     0.0004
+  Bagnères-de-Bigorre    31.1625      0.0000    31.1625
+               Laruns    31.3515     31.3514     0.0001
+               Campan    43.7352      0.0000    43.7352
+                Urdos    60.7812     60.7808     0.0004
+                Borce    99.8515     45.6297    54.2266
+       Gavarnie-Gèdre    99.9174     49.2261    50.6937
+       Arrens-Marsous    99.9538     35.2054    64.7489
+            Cauterets    99.9671     53.2649    46.7037
+              Estaing    99.9808     44.1729    55.8092
+               Accous    99.9823     15.3224    84.6600
+
+Les 10 suivantes :
+                 nom  part_parc
+   Sévignacq-Meyracq    99.9960
+   Luz-Saint-Sauveur    99.9968
+              Etsaut    99.9983
+       Ayros-Arbouix    99.9983
+     Louvie-Soubiron    99.9984
+              Bedous    99.9987
+              Castet    99.9990
+Pierrefitte-Nestalas    99.9990
+      Artalens-Souin    99.9991
+       Esquièze-Sère    99.9993
+
+Seuil retenu : 0.1 %
+communes retenues, tracé précis : 69 | tracé généralisé : 105 | différence : ['64064', '64069', '64085', '64110', '64148', '64157', '64204', '64240', '64257', '64330', '64353', '64360', '64422', '64433', '64463', '64473', '64506', '65031', '65056', '65058', '65092', '65098', '65106', '65116', '65124', '65157', '65191', '65202', '65205', '65209', '65384', '65393', '65400', '65411', '65435', '65467']
+
+== Communes retenues
+nombre : 69 | par département : {'65': 51, '64': 18}
+population totale de ces communes : 31164 (population des communes entières, pas celle vivant dans le Parc)
+statut : {'aire_seule': 55, 'avec_coeur': 14}
+
+Distribution de la part du territoire en cœur, classes actuelles :
+  de None à 0.01 % : 55 communes
+  de 0.01 à 10 % : 2 communes
+  de 10 à 30 % : 5 communes
+  de 30 à None % : 7 communes
+
+Communes avec du cœur, de la plus petite part à la plus grande :
+              nom  part_coeur_pct
+         Betpouey            2.36
+          Barèges            5.66
+           Lescun           11.81
+           Etsaut           14.74
+           Accous           15.32
+Luz-Saint-Sauveur           20.38
+        Aragnouet           28.97
+           Laruns           31.35
+   Arrens-Marsous           35.21
+          Estaing           44.17
+            Borce           45.63
+   Gavarnie-Gèdre           49.23
+        Cauterets           53.26
+            Urdos           60.78
+
+points situés dans leur commune : 69 sur 69
+(pour comparaison, centroïdes dans leur commune : 66 sur 69 )
+
+PMTiles : donnees/communes.pmtiles | 867625 octets
+
+Communes et points présents dans les tuiles, par zoom :
+ zoom  communes  points  donnee
+    6        69      69      69
+    7        69      69      69
+    8        69      69      69
+    9        69      69      69
+   10        69      69      69
+   11        69      69      69
+   12        69      69      69
+   13        69      69      69
+   14        69      69      69
+
+stats.json écrit : donnees/stats.json

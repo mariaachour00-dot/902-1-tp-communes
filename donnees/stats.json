@@ -1,0 +1,14 @@
+{
+  "pop_max": 7060.0,
+  "rayon_max_px": 28,
+  "bornes_part_coeur": [
+    0.01,
+    10,
+    30
+  ],
+  "echantillons_population": [
+    500,
+    2000,
+    7000
+  ]
+}
